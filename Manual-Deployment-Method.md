@@ -9,7 +9,7 @@ Don't have an account? Simple. Sign up for your free Developer for Individuals s
 
 2. [Update the bootloader](https://github.com/parmstro/94Pi4/wiki/Update-the-bootloader) on your RPi using your favourite imaging tool and a spare MicroSD card.
 3. [Create your OS MicroSD card](https://github.com/parmstro/94Pi4/wiki/Create-your-OS-MicroSD) with the latest UEFI Firmware (this process was tested with 1.33).
-4. Copy your RHEL 9 ISO to a USB stick of sufficient size using dd.
+4. [Copy your RHEL 9 ISO to a USB](https://github.com/parmstro/94Pi4/wiki/Copy-the-ISO) stick of sufficient size using dd.
 5. Put your OS MicroSD and your ISO USB stick in the Pi4 and boot it.
 6. This should bring up the anaconda installer GUI. Select your installation options. Follow the prompts.
 7. One prompt asks you to Register your system to the Red Hat Portal. Do this! It ensures you have the latest bits and dependencies.
