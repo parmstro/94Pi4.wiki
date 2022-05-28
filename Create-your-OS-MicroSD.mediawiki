@@ -15,8 +15,8 @@ The OS MicroSD card will initially have a single partition on it that contains t
        label: dos
        label-id: 0xcf1353bd
        device: /dev/sdb
-       unit: sectors
-        
+       unit: sectors                    
+       
        /dev/sdb1 : start=        2048, size=      409600, type=b
        EOF
      $
