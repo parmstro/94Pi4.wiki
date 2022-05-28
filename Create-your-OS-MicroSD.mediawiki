@@ -7,3 +7,16 @@ The OS MicroSD card will initially have a single partition on it that contains t
      $ mkdir -p ~/Downloads/rpi4/firmware
      $ wget https://github.com/pftf/RPi4/releases/download/v1.33/RPi4_UEFI_Firmware_v1.33.zip
      $ unzip RPi4_UEFI_Firmware_v1.33.zip -d 1.33/
+
+2. Format your MicroSD card so that it has a 200Mib FAT32 partition to hold the firmware. The remainder of the disk will host RHEL. I recommend a 128GB card minimum. 
+
+     $ sudo sfdisk --delete /dev/sdb
+     $ sudo sfdisk /dev/sdb <<EOF
+       label: dos
+       label-id: 0xcf1353bd
+       device: /dev/sdb
+       unit: sectors
+        
+       /dev/sdb1 : start=        2048, size=      409600, type=b
+       EOF
+     $
