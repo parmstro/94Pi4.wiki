@@ -1,4 +1,4 @@
-# Create your OS MicroSD
+Create your OS MicroSD
 
 The OS MicroSD card will initially have a single partition on it that contains the UEFI firmware that can boot our RHEL9 iso. We can download the latest from the Pi Firmware Task Force github [releases for Pi4](https://github.com/pftf/RPi4/releases). The pftf produces SBBR-compliant (UEFI+ACPI) AArch64 firmware for Raspberry Pi systems. At the time of this page the latest for the Pi4 is version 1.33 and that is what has been tested so far. I expect that later versions will not change the expected behaviour.
 
