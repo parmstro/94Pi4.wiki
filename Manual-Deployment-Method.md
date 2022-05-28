@@ -7,7 +7,7 @@ This method uses all of manual steps but gets you where you are going. It may be
 
 Don't have an account? Simple. Sign up for your free Developer for Individuals subscription using your non-work email at the [Red Hat Developers](https://developers.redhat.com) site. This entitles you or your small business to run 16 instances of Red Hat Enterprise Linux in production. Free RHEL, can't beat that!
 
-2. Update the bootloader on your RPi using your favourite imaging tool and a spare MicroSD card.
+2. [Update the bootloader](https://github.com/parmstro/94Pi4/wiki/Update-the-bootloader) on your RPi using your favourite imaging tool and a spare MicroSD card.
 3. Create your OS MicroSD card with the latest UEFI Firmware (this process was tested with 1.33).
 4. Copy your RHEL 9 ISO to a USB stick of sufficient size using dd.
 5. Put your OS MicroSD and your ISO USB stick in the Pi4 and boot it.
