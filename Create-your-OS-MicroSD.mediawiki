@@ -7,6 +7,7 @@ We can download the latest from the Pi Firmware Task Force github [releases for 
 1. Download and extract the zip file in a suitable directory on your development workstation e.g. ~/Downloads/rpi4/firmware
 
      $ mkdir -p ~/Downloads/rpi4/firmware
+     $ cd ~/Downloads/rpi4/firmware
      $ wget https://github.com/pftf/RPi4/releases/download/v1.33/RPi4_UEFI_Firmware_v1.33.zip
      $ unzip RPi4_UEFI_Firmware_v1.33.zip -d 1.33/
 
