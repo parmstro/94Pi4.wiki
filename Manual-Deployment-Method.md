@@ -2,6 +2,10 @@
 
 This method uses all of manual steps but gets you where you are going. It may be valuable to walk through this once to understand the process. If you think this isn't for you, jump right to the [Automating Deployment with Ansible](https://github.com/parmstro/94Pi4/wiki/Automating-Deployment-with-Ansible) page.
 
+## NOTE: I am finding that I am not able to install RHEL 9.4 or later on RPi4, by the manual method or Grub2 EFI. The EFI stub fails to boot the kernel. I have upgraded a system all the way to RHEL 9.3+64k and the system boots fine. Running an dnf update succeeds, however, the system will not boot. I am trying to diagnose. 
+Satellite kickstart of RHEL 9.2 succeeds.
+
+
 ## Deploying Red Hat Enterprise Linux Manually on RPi4
 1. Log into your Red Hat Account on the [Red Hat Portal](https://access.redhat.com) and navigate to Downloads for [Red Hat Enterprise Linux for ARM 64](https://access.redhat.com/downloads/content/419/ver=/rhel---9/9.0/aarch64/product-software). Select and download the Red Hat Enterprise Linux 9 for ARM DVD ISO. Or you can alternately use the Boot ISO. Smaller. Faster to download and copy, then you pull all your bits from the cloud == latest and greatest.
 
