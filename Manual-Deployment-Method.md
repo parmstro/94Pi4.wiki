@@ -2,7 +2,9 @@
 
 This method uses all of manual steps but gets you where you are going. It may be valuable to walk through this once to understand the process. If you think this isn't for you, jump right to the [Automating Deployment with Ansible](https://github.com/parmstro/94Pi4/wiki/Automating-Deployment-with-Ansible) page.
 
-## NOTE: I am finding that I am not able to install RHEL 9.4 or later on RPi4, by the manual method or Grub2 EFI. The EFI stub fails to boot the kernel. I have upgraded a system all the way to RHEL 9.3+64k and the system boots fine. Running an dnf update succeeds, however, the system will not boot. I am trying to diagnose. 
+## NOTE: 
+
+I am finding that I am not able to install RHEL 9.4 or later on RPi4, by the manual method or Grub2 EFI. The EFI stub fails to boot the kernel. I have upgraded a system all the way to RHEL 9.3+64k and the system boots fine. Running an dnf update succeeds, however, the system will not boot. I am trying to diagnose. 
 Satellite kickstart of RHEL 9.2 succeeds.
 
 
